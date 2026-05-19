@@ -176,9 +176,9 @@ if uploaded_file is not None:
 
             st.bar_chart(results_df.set_index("Model"))
 
-        # =========================
+        
         # REGRESSION
-        # =========================
+        
         elif task_type == "regression":
 
             X = processed_df.drop(columns=[target_column])
@@ -218,9 +218,9 @@ if uploaded_file is not None:
 
             st.bar_chart(results_df.set_index("Model"))
 
-        # =========================
+        
         # CLUSTERING
-        # =========================
+        
         else:
 
             X = processed_df

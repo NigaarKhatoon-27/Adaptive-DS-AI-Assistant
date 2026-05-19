@@ -15,9 +15,8 @@ from xgboost import XGBClassifier
 from xgboost import XGBRegressor
 
 
-# =========================
 # Classification Models
-# =========================
+
 def train_classification_models(X, y):
 
     X_train, X_test, y_train, y_test = train_test_split(
@@ -60,9 +59,9 @@ def train_classification_models(X, y):
     return results
 
 
-# =========================
+
 # Regression Models
-# =========================
+
 def train_regression_models(X, y):
 
     X_train, X_test, y_train, y_test = train_test_split(
@@ -103,9 +102,9 @@ def train_regression_models(X, y):
     return results
 
 
-# =========================
+
 # Clustering Model
-# =========================
+
 def train_clustering_model(X):
 
     model = KMeans(
